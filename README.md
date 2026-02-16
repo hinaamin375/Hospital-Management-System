@@ -129,8 +129,6 @@ This project is open source and available for educational purposes.
 
 **Hina Amin**
 - GitHub: [@hinaamin375](https://github.com/hinaamin375)
-- (Add other contact details if desired)
-
 ## 🙏 Acknowledgments
 
 - Built as part of healthcare management system project
